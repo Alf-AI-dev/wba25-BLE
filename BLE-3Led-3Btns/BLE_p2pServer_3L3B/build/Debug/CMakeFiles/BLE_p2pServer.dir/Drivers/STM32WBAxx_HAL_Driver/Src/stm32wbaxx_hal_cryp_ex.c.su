@@ -1,0 +1,3 @@
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Drivers/STM32WBAxx_HAL_Driver/Src/stm32wbaxx_hal_cryp_ex.c:106:19:HAL_CRYPEx_AESGCM_GenerateAuthTAG	72	static
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Drivers/STM32WBAxx_HAL_Driver/Src/stm32wbaxx_hal_cryp_ex.c:222:19:HAL_CRYPEx_AESCCM_GenerateAuthTAG	40	static
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Drivers/STM32WBAxx_HAL_Driver/Src/stm32wbaxx_hal_cryp_ex.c:906:26:CRYPEx_WaitFLAG	32	static

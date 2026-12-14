@@ -1,0 +1,5 @@
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Modules/BasicAES/baes_cmac.c:46:13:BAES_CmacKeyRoll	1
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Modules/BasicAES/baes_cmac.c:62:13:BAES_CmacRawEncrypt	1
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Modules/BasicAES/baes_cmac.c:85:6:BAES_CmacSetKey	1
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Modules/BasicAES/baes_cmac.c:115:6:BAES_CmacSetVector	2
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Modules/BasicAES/baes_cmac.c:137:6:BAES_CmacCompute	9

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nucleo LED Control</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Nucleo LED Control</h1>
+  <p id="status" role="status">Not connected</p>
+  <button id="connect">Connect</button>
+
+  <section>
+    <h2>LEDs</h2>
+    <label class="row" id="led0" style="--c:#2f7bff"><span class="name"><span class="dot"></span>LD1 blue</span><input type="checkbox" disabled></label>
+    <label class="row" id="led1" style="--c:#22a54a"><span class="name"><span class="dot"></span>LD2 green</span><input type="checkbox" disabled></label>
+    <label class="row" id="led2" style="--c:#e5392f"><span class="name"><span class="dot"></span>LD3 red</span><input type="checkbox" disabled></label>
+  </section>
+
+  <section>
+    <h2>Buttons</h2>
+    <div class="row" id="btn0">B1 <span class="state">–</span></div>
+    <div class="row" id="btn1">B2 <span class="state">–</span></div>
+    <div class="row" id="btn2">B3 <span class="state">–</span></div>
+  </section>
+
+  <section>
+    <h2>Messages (newest first)</h2>
+    <pre id="log"></pre>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

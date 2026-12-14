@@ -1,0 +1,13 @@
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Modules/Flash/simple_nvm_arbiter.c:239:20:SNVMA_Init	31
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Modules/Flash/simple_nvm_arbiter.c:441:20:SNVMA_Register	18
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Modules/Flash/simple_nvm_arbiter.c:552:20:SNVMA_Restore	18
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Modules/Flash/simple_nvm_arbiter.c:680:20:SNVMA_Write	7
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Modules/Flash/simple_nvm_arbiter.c:793:6:SNVMA_FlashManagerCallback	47
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Modules/Flash/simple_nvm_arbiter.c:1497:9:IsHeaderPresent	12
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Modules/Flash/simple_nvm_arbiter.c:1520:9:IsHeaderOk	6
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Modules/Flash/simple_nvm_arbiter.c:1560:9:IsCrcOk	21
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Modules/Flash/simple_nvm_arbiter.c:1720:9:IsSameContent	4
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Modules/Flash/simple_nvm_arbiter.c:1738:19:GetNewestBank	3
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Modules/Flash/simple_nvm_arbiter.c:1760:9:EraseSector	7
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Modules/Flash/simple_nvm_arbiter.c:1798:17:StartFlashWrite	9
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Modules/Flash/simple_nvm_arbiter.c:1902:6:InvokeBufferCallback	6

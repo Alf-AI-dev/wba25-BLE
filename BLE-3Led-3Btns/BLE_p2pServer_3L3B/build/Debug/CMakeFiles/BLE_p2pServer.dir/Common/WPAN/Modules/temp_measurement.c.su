@@ -1,0 +1,2 @@
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Modules/temp_measurement.c:48:23:TEMPMEAS_Init	16	static
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Modules/temp_measurement.c:69:6:TEMPMEAS_RequestTemperatureMeasurement	32	static,ignoring_inline_asm

@@ -1,0 +1,8 @@
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Drivers/STM32WBAxx_HAL_Driver/Inc/stm32wbaxx_ll_pwr.h:699:22:LL_PWR_EnableUltraLowPowerMode	1
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Drivers/STM32WBAxx_HAL_Driver/Inc/stm32wbaxx_ll_pwr.h:2072:26:LL_PWR_IsActiveFlag_SB	2
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Drivers/STM32WBAxx_HAL_Driver/Inc/stm32wbaxx_ll_cortex.h:317:22:LL_LPM_EnableSleep	1
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/System/Interfaces/stm32_lpm_if.c:715:23:PWR_EnterSleepMode	1
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/System/Interfaces/stm32_lpm_if.c:734:23:PWR_ExitSleepMode	1
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/System/Interfaces/stm32_lpm_if.c:747:10:is_boot_from_standby	3
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/System/Interfaces/stm32_lpm_if.c:844:6:LPM_IdleMode	1
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/System/Interfaces/stm32_lpm_if.c:851:6:LPM_SleepMode	1

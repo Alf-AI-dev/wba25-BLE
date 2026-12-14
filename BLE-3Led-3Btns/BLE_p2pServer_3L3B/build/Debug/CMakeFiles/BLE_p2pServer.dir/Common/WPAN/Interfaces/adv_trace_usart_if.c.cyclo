@@ -1,0 +1,7 @@
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Interfaces/adv_trace_usart_if.c:69:25:UART_Init	1
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Interfaces/adv_trace_usart_if.c:81:25:UART_DeInit	2
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Interfaces/adv_trace_usart_if.c:98:25:UART_StartRx	2
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Interfaces/adv_trace_usart_if.c:117:25:UART_TransmitDMA	11
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Interfaces/adv_trace_usart_if.c:160:13:UsartIf_TxCpltCallback	1
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Interfaces/adv_trace_usart_if.c:169:13:UsartIf_RxCpltCallback	1
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Interfaces/adv_trace_usart_if.c:181:18:get_IRQn_Type_from_DMA_HandleTypeDef	9

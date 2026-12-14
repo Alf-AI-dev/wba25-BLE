@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/build/Debug/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

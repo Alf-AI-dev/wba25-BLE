@@ -1,0 +1,6 @@
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Modules/RTDebug/RTDebug.c:34:6:SYSTEM_DEBUG_SIGNAL_SET	1
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Modules/RTDebug/RTDebug.c:41:6:SYSTEM_DEBUG_SIGNAL_RESET	1
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Modules/RTDebug/RTDebug.c:48:6:SYSTEM_DEBUG_SIGNAL_TOGGLE	1
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Modules/RTDebug/RTDebug.c:60:6:LINKLAYER_DEBUG_SIGNAL_SET	1
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Modules/RTDebug/RTDebug.c:67:6:LINKLAYER_DEBUG_SIGNAL_RESET	1
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Modules/RTDebug/RTDebug.c:74:6:LINKLAYER_DEBUG_SIGNAL_TOGGLE	1

@@ -1,0 +1,13 @@
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Modules/Log/log_module.c:118:6:Log_Module_PrintWithArg	3
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Modules/Log/log_module.c:171:6:Log_Module_Print	1
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Modules/Log/log_module.c:186:6:Log_Module_Init	1
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Modules/Log/log_module.c:196:6:Log_Module_DeInit	1
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Modules/Log/log_module.c:201:6:Log_Module_Set_Verbose_Level	1
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Modules/Log/log_module.c:206:6:Log_Module_Set_Region	1
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Modules/Log/log_module.c:211:6:Log_Module_Add_Region	1
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Modules/Log/log_module.c:216:6:Log_Module_Remove_Region	1
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Modules/Log/log_module.c:221:6:Log_Module_Enable_All_Regions	1
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Modules/Log/log_module.c:226:17:Get_Region_Mask	2
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Modules/Log/log_module.c:240:6:Log_Module_Set_Multiple_Regions	1
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Modules/Log/log_module.c:245:6:Log_Module_Set_Color	2
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Modules/Log/log_module.c:253:6:Log_Module_RegisterTimeStampFunction	1

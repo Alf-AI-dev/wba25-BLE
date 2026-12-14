@@ -1,0 +1,8 @@
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Modules/MemoryManager/advanced_memory_manager.c:177:22:AMM_Init	20
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Modules/MemoryManager/advanced_memory_manager.c:347:22:AMM_DeInit	2
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Modules/MemoryManager/advanced_memory_manager.c:381:22:AMM_Alloc	13
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Modules/MemoryManager/advanced_memory_manager.c:558:22:AMM_Free	12
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Modules/MemoryManager/advanced_memory_manager.c:664:6:AMM_BackgroundProcess	3
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Modules/MemoryManager/advanced_memory_manager.c:683:6:pushPending	4
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Modules/MemoryManager/advanced_memory_manager.c:695:6:passPendingToActive	2
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Modules/MemoryManager/advanced_memory_manager.c:708:39:popActive	2

@@ -1,0 +1,6 @@
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/STM32_WPAN/App/p2p_server_app.c:107:6:P2P_SERVER_Notification	15
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/STM32_WPAN/App/p2p_server_app.c:189:6:P2P_SERVER_APP_EvtRx	3
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/STM32_WPAN/App/p2p_server_app.c:226:6:P2P_SERVER_APP_Init	1
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/STM32_WPAN/App/p2p_server_app.c:247:6:P2P_SERVER_APP_ButtonPressed	3
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/STM32_WPAN/App/p2p_server_app.c:265:13:P2P_SERVER_Switch_c_SendNotification	3
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/STM32_WPAN/App/p2p_server_app.c:307:13:P2P_SERVER_APP_LED_BUTTON_context_Init	2

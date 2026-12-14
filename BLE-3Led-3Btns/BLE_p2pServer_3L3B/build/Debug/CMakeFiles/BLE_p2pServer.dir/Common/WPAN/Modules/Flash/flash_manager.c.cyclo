@@ -1,0 +1,8 @@
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Modules/Flash/flash_manager.c:124:6:FM_Init	2
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Modules/Flash/flash_manager.c:145:17:FM_Write	11
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Modules/Flash/flash_manager.c:200:17:FM_Erase	9
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Modules/Flash/flash_manager.c:247:6:FM_BackgroundProcess	24
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Modules/Flash/flash_manager.c:450:24:FM_CheckFlashManagerState	11
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Modules/Flash/flash_manager.c:533:13:FM_WindowAllowed_Callback	1
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Modules/Flash/flash_manager.c:544:24:FM_MutexTake	1
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Common/WPAN/Modules/Flash/flash_manager.c:549:24:FM_MutexRelease	1

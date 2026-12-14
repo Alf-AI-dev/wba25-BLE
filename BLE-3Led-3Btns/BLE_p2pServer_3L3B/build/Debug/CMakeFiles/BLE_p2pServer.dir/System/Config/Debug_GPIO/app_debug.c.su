@@ -1,0 +1,4 @@
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/System/Config/Debug_GPIO/app_debug.c:799:6:APP_DEBUG_SIGNAL_SET	16	static
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/System/Config/Debug_GPIO/app_debug.c:805:6:APP_DEBUG_SIGNAL_RESET	16	static
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/System/Config/Debug_GPIO/app_debug.c:812:6:APP_DEBUG_SIGNAL_TOGGLE	16	static
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/System/Config/Debug_GPIO/app_debug.c:827:6:RT_DEBUG_GPIO_Init	4	static

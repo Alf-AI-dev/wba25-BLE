@@ -1,0 +1,5 @@
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Utilities/lpm/tiny_lpm/stm32_lpm.c:241:6:UTIL_LPM_Init	2
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Utilities/lpm/tiny_lpm/stm32_lpm.c:270:6:UTIL_LPM_DeInit	1
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Utilities/lpm/tiny_lpm/stm32_lpm.c:286:6:UTIL_LPM_SetMaxMode	3
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Utilities/lpm/tiny_lpm/stm32_lpm.c:314:9:UTIL_LPM_GetMaxMode	3
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Utilities/lpm/tiny_lpm/stm32_lpm.c:345:6:UTIL_LPM_Enter	3

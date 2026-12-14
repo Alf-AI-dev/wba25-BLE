@@ -1,0 +1,17 @@
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Drivers/STM32WBAxx_HAL_Driver/Src/stm32wbaxx_hal_dma.c:239:19:HAL_DMA_Init	5
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Drivers/STM32WBAxx_HAL_Driver/Src/stm32wbaxx_hal_dma.c:335:19:HAL_DMA_DeInit	5
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Drivers/STM32WBAxx_HAL_Driver/Src/stm32wbaxx_hal_dma.c:468:19:HAL_DMA_Start	4
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Drivers/STM32WBAxx_HAL_Driver/Src/stm32wbaxx_hal_dma.c:523:19:HAL_DMA_Start_IT	6
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Drivers/STM32WBAxx_HAL_Driver/Src/stm32wbaxx_hal_dma.c:595:19:HAL_DMA_Abort	7
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Drivers/STM32WBAxx_HAL_Driver/Src/stm32wbaxx_hal_dma.c:687:19:HAL_DMA_Abort_IT	3
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Drivers/STM32WBAxx_HAL_Driver/Src/stm32wbaxx_hal_dma.c:723:19:HAL_DMA_PollForTransfer	18
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Drivers/STM32WBAxx_HAL_Driver/Src/stm32wbaxx_hal_dma.c:895:6:HAL_DMA_IRQHandler	29
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Drivers/STM32WBAxx_HAL_Driver/Src/stm32wbaxx_hal_dma.c:1131:19:HAL_DMA_RegisterCallback	11
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Drivers/STM32WBAxx_HAL_Driver/Src/stm32wbaxx_hal_dma.c:1210:19:HAL_DMA_UnRegisterCallback	13
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Drivers/STM32WBAxx_HAL_Driver/Src/stm32wbaxx_hal_dma.c:1318:22:HAL_DMA_GetState	1
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Drivers/STM32WBAxx_HAL_Driver/Src/stm32wbaxx_hal_dma.c:1330:10:HAL_DMA_GetError	1
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Drivers/STM32WBAxx_HAL_Driver/Src/stm32wbaxx_hal_dma.c:1374:19:HAL_DMA_ConfigChannelAttributes	4
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Drivers/STM32WBAxx_HAL_Driver/Src/stm32wbaxx_hal_dma.c:1462:19:HAL_DMA_GetConfigChannelAttributes	7
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Drivers/STM32WBAxx_HAL_Driver/Src/stm32wbaxx_hal_dma.c:1540:19:HAL_DMA_GetLockChannelAttributes	3
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Drivers/STM32WBAxx_HAL_Driver/Src/stm32wbaxx_hal_dma.c:1589:13:DMA_SetConfig	1
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Drivers/STM32WBAxx_HAL_Driver/Src/stm32wbaxx_hal_dma.c:1614:13:DMA_Init	3

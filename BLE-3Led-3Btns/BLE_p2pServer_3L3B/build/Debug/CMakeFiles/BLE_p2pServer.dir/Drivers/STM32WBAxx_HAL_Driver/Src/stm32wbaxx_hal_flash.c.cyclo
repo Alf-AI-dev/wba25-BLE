@@ -1,0 +1,14 @@
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Drivers/STM32WBAxx_HAL_Driver/Src/stm32wbaxx_hal_flash.c:175:19:HAL_FLASH_Program	4
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Drivers/STM32WBAxx_HAL_Driver/Src/stm32wbaxx_hal_flash.c:248:19:HAL_FLASH_Program_IT	4
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Drivers/STM32WBAxx_HAL_Driver/Src/stm32wbaxx_hal_flash.c:315:6:HAL_FLASH_IRQHandler	10
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Drivers/STM32WBAxx_HAL_Driver/Src/stm32wbaxx_hal_flash.c:470:13:HAL_FLASH_EndOfOperationCallback	1
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Drivers/STM32WBAxx_HAL_Driver/Src/stm32wbaxx_hal_flash.c:488:13:HAL_FLASH_OperationErrorCallback	1
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Drivers/STM32WBAxx_HAL_Driver/Src/stm32wbaxx_hal_flash.c:521:19:HAL_FLASH_Unlock	3
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Drivers/STM32WBAxx_HAL_Driver/Src/stm32wbaxx_hal_flash.c:563:19:HAL_FLASH_Lock	2
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Drivers/STM32WBAxx_HAL_Driver/Src/stm32wbaxx_hal_flash.c:686:19:HAL_FLASH_OB_Unlock	3
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Drivers/STM32WBAxx_HAL_Driver/Src/stm32wbaxx_hal_flash.c:708:19:HAL_FLASH_OB_Lock	2
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Drivers/STM32WBAxx_HAL_Driver/Src/stm32wbaxx_hal_flash.c:726:19:HAL_FLASH_OB_Launch	1
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Drivers/STM32WBAxx_HAL_Driver/Src/stm32wbaxx_hal_flash.c:767:10:HAL_FLASH_GetError	1
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Drivers/STM32WBAxx_HAL_Driver/Src/stm32wbaxx_hal_flash.c:791:19:FLASH_WaitForLastOperation	6
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Drivers/STM32WBAxx_HAL_Driver/Src/stm32wbaxx_hal_flash.c:858:13:FLASH_Program_DoubleWord	2
+/Users/alf-pc/STM32Cube/Projects/WBA/BLE_p2pServer_3L3B/Drivers/STM32WBAxx_HAL_Driver/Src/stm32wbaxx_hal_flash.c:947:13:FLASH_Program_Burst	2
